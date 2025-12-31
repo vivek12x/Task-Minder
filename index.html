@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="script.css">
+</head>
+<body>
+    
+    <div class="container">
+        <div class="header">
+    <div class="app-title">TaskMinder</div>
+    <button class="add-btn" onclick="toggleAddForm()">+</button>
+</div>
+
+        <div class="progress-text">
+            <span id="progress-text">0/5 completed</span>
+        </div>
+
+        <div class="progress-circle">
+            <div class="circle-bg">
+                <div class="circle-fill" id="circle-fill"></div>
+                <div class="circle-divider"></div>
+            </div>
+        </div>
+
+        <ul class="todo-list" id="todo-list">
+            
+            
+        </ul>
+
+        <div class="add-todo-form" id="add-todo-form">
+            <input type="text" class="form-input" placeholder="Task title" id="task-title">
+            <input type="text" class="form-input" placeholder="Time (optional)" id="task-time">
+            <div class="form-buttons">
+                <button class="btn btn-secondary" onclick="toggleAddForm()">Cancel</button>
+                <button class="btn btn-primary" onclick="addTodo()">Add</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
